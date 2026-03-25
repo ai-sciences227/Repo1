@@ -1,10 +1,1 @@
- Volume in drive C has no label.
- Volume Serial Number is A6F6-C35A
-
- Directory of C:\Users\Chamara\Desktop\Maggie\MyProject
-
-03/25/2026  10:25 PM    <DIR>          .
-03/25/2026  10:25 PM    <DIR>          ..
-03/25/2026  10:25 PM                 0 test.txt
-               1 File(s)              0 bytes
-               2 Dir(s)  40,614,445,056 bytes free
+Change 1
